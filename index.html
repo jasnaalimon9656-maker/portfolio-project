@@ -1,25 +1,299 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HTML, CSS & JS Example</title>
-  <!-- Link to CSS -->
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jasna AV | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-  <div class="card">
-    <h1>Click Counter</h1>
-    <p id="count-display">0</p>
-    <div class="buttons">
-      <button id="decrease-btn">-</button>
-      <button id="reset-btn">Reset</button>
-      <button id="increase-btn">+</button>
-    </div>
-  </div>
+<!-- NAVBAR -->
 
-  <!-- Link to JavaScript (placed at the end so HTML loads first) -->
-  <script src="script.js"></script>
+<header>
+    <nav class="navbar">
+
+        <a href="#home" class="logo">JASNA<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#career">Career</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu" id="menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Jasna AV</span></h1>
+
+        <h2>Aspiring <span>DevOps Engineer</span></h2>
+
+        <p>
+            I am a Computer Science student passionate
+            about technology, programming and software
+            development. I enjoy exploring new technologies
+            and developing my technical skills.
+            My ambition is to build a successful career
+            in the IT industry as a DevOps Engineer.
+        </p>
+
+        <div class="home-buttons">
+
+            <a href="#about" class="btn">About Me</a>
+
+            <a href="#contact" class="btn outline">Contact Me</a>
+
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://github.com/" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="home-image">
+
+        <div class="profile-circle">
+            <i class="fas fa-user-graduate"></i>
+        </div>
+
+        <div class="floating-card">
+            <i class="fas fa-cloud"></i>
+            Aspiring DevOps Engineer
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-box">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            Hello! I am Jasna AV, pursuing B.Sc Computer
+            Science at Assabah Arts and Science College,
+            affiliated with Calicut University.
+
+            My graduation period is 2023–2026.
+
+            I have also undertaken technical training
+            at Zoople Technologies.
+
+            I am passionate about technology, programming,
+            web development and cloud computing.
+
+            I am interested in building a career in
+            DevOps engineering. I believe in continuous
+            learning, creativity and improving my
+            technical knowledge.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="section" id="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-card">
+
+        <i class="fas fa-graduation-cap"></i>
+
+        <h3>B.Sc Computer Science</h3>
+
+        <h4>Assabah Arts and Science College</h4>
+
+        <p>Calicut University</p>
+
+        <span>2023 – 2026</span>
+
+    </div>
+
+</section>
+
+
+<!-- TRAINING SECTION -->
+
+<section class="section" id="training">
+
+    <h2 class="heading">My <span>Training</span></h2>
+
+    <div class="training-card">
+
+        <i class="fas fa-laptop-code"></i>
+
+        <h3>Technical Training</h3>
+
+        <h4>Zoople Technologies</h4>
+
+        <p>
+            I participated in technical training at
+            Zoople Technologies to enhance my technical
+            knowledge, develop practical skills and
+            improve my understanding of the IT industry.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section class="section" id="skills">
+
+    <h2 class="heading">My <span>Technical Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>Web Designing</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CAREER OBJECTIVE -->
+
+<section class="section" id="career">
+
+    <h2 class="heading">Career <span>Objective</span></h2>
+
+    <div class="career-box">
+
+        <i class="fas fa-cloud"></i>
+
+        <h3>Aspiring DevOps Engineer</h3>
+
+        <p>
+            My career objective is to become a skilled
+            DevOps Engineer by developing my knowledge
+            in automation, cloud computing, CI/CD pipelines
+            and infrastructure management.
+
+            I am enthusiastic about exploring new
+            technologies, improving my technical
+            abilities and contributing to the
+            technology industry.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="section" id="contact">
+
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p class="contact-text">
+        Let's connect and explore new opportunities!
+    </p>
+
+    <form id="contactForm">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 Jasna AV | All Rights Reserved.</p>
+
+    <a href="#home">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
 </html>
