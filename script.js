@@ -1,36 +1,51 @@
-// Select elements from the HTML
-const countDisplay = document.getElementById('count-display');
-const decreaseBtn = document.getElementById('decrease-btn');
-const resetBtn = document.getElementById('reset-btn');
-const increaseBtn = document.getElementById('increase-btn');
 
-let count = 0;
+// MOBILE NAVIGATION
 
-// Update the number and color on screen
-function updateDisplay() {
-  countDisplay.textContent = count;
-  
-  if (count > 0) {
-    countDisplay.style.color = '#28a745'; // Green
-  } else if (count < 0) {
-    countDisplay.style.color = '#dc3545'; // Red
-  } else {
-    countDisplay.style.color = '#333';    // Default dark gray
-  }
-}
+const menu = document.getElementById("menu");
+const navLinks = document.getElementById("navLinks");
 
-// Add click events to buttons
-increaseBtn.addEventListener('click', () => {
-  count++;
-  updateDisplay();
+menu.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
 });
 
-decreaseBtn.addEventListener('click', () => {
-  count--;
-  updateDisplay();
+
+// CLOSE MENU AFTER CLICKING
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+    });
 });
 
-resetBtn.addEventListener('click', () => {
-  count = 0;
-  updateDisplay();
+
+// CONTACT FORM
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    alert("Thank you for contacting Jasna AV!");
+
+    contactForm.reset();
+});
+
+
+// SMOOTH SCROLL
+
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener("click", function(event) {
+
+        const target = document.querySelector(
+            this.getAttribute("href")
+        );
+
+        if (target) {
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
 });
